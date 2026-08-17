@@ -1,0 +1,38 @@
+Loaded raw dataset: 15 rows, 11 columns
+Raw columns: ['CustomerID', 'Gender', 'Age', 'TenureMonths', 'SubscriptionType', 'MonthlyCharges', 'TotalCharges', 'ContractType', 'SupportTickets', 'PaymentMethod', 'Churn']
+Standardized column headers: ['customer_id', 'gender', 'age', 'tenure_months', 'subscription_type', 'monthly_charges', 'total_charges', 'contract_type', 'support_tickets', 'payment_method', 'churn']
+Full-row duplicates found: 0
+Duplicate customer_id values found: 0
+-> No duplicates present. No rows dropped.
+Missing value counts per column:
+customer_id          0
+gender               0
+age                  0
+tenure_months        0
+subscription_type    0
+monthly_charges      0
+total_charges        0
+contract_type        0
+support_tickets      0
+payment_method       0
+churn                0
+-> No rows missing customer_id or churn.
+-> Dataset had zero missing values; no imputation was necessary.
+Data types after validation:
+customer_id              str
+gender                   str
+age                    Int64
+tenure_months          Int64
+subscription_type        str
+monthly_charges      float64
+total_charges        float64
+contract_type            str
+support_tickets        Int64
+payment_method           str
+churn                    str
+Standardized categorical text fields (Title Case) and customer_id (UPPER).
+No date columns present in this dataset.
+Rows where total_charges != monthly_charges * tenure_months: 0
+
+Final cleaned dataset: 15 rows, 11 columns
+Saved cleaned CSV to: /mnt/user-data/outputs/customer_churn_clean.csv
